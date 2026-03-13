@@ -54,29 +54,27 @@ This progress tracking software will help Sofia to break big goals into smaller 
    * FR2:  [The system shall allow the user to view their weekly running schedule.](https://github.com/Ayana-Gray/CS690-Project/issues/10)
    * FR3:  [Each day the system will provide the user with their daily task(s).](https://github.com/Ayana-Gray/CS690-Project/issues/11)
    * FR4:  [User shall record their progress.](https://github.com/Ayana-Gray/CS690-Project/issues/12)
-   * FR5:  [The system shall tabulate weekly milestones based on tasks completed, miles ran, long run tempo pace and perceived endurance.]()
-   * FR6:  [The user shall have the ability to view a progress report of their weekly milestones.]()
-   * NFR1: [Usability - How easily users accomplish tasks.](https://github.com/Ayana-Gray/CS690-Project/issues/)
+   * FR5:  [The system shall tabulate weekly milestones.](https://github.com/Ayana-Gray/CS690-Project/issues/13)
+   * FR6:  [The user shall have the ability to view a progress report of their weekly milestones.](https://github.com/Ayana-Gray/CS690-Project/issues/14)
+   * NFR1: [Usability - How easily users accomplish tasks.](https://github.com/Ayana-Gray/CS690-Project/issues/15)
 
 
 * UC3: Manage Novel Writing Project
-   * FR1:  [There shall be 5 phases. Each phase shall have one or more tasks to complete.]()
-   * FR2:  [Each day the user shall record if they completed the tasks associated with each phase.]()
-   * FR3:  [Completion of a phase shall be recorded as a milestone.]()
-   * FR4:  [User shall have the ability to view the 5 phases of the Novel Writing process.]()
-   * FR5:  [User shall have the ability to view which phases she has completed.]()
-   * NFR1: [Usability - How easily users accomplish tasks.](https://github.com/Ayana-Gray/CS690-Project/issues/)
+   * FR1:  [There shall be 5 phases. Each phase shall have one or more tasks to complete.](https://github.com/Ayana-Gray/CS690-Project/issues/16)
+   * FR2:  [The user shall record their progress.](https://github.com/Ayana-Gray/CS690-Project/issues/17)
+   * FR3:  [The user shall view which phases she has completed.](https://github.com/Ayana-Gray/CS690-Project/issues/18)
+   * NFR1: [Usability - How easily users accomplish tasks.](https://github.com/Ayana-Gray/CS690-Project/issues/19)
 
 
 * UC4: Reset Language Learning, Long Distance Training, and Novel Writing Project.
-   * FR1:   [User can reset the Language Learning Module once her lessons are complete.](https://github.com/Ayana-Gray/CS690-Project/wiki/Home/_edit)
-   * FR2:   [User can reset her Long Distance Training Module once her race is completed.](https://github.com/Ayana-Gray/CS690-Project/wiki/Home/_edit)
-   * FR3:   [User can reset the Novel Writing Project once the project is completed.](https://github.com/Ayana-Gray/CS690-Project/wiki/Home/_edit)
+   * FR1:   [User can reset the Language Learning Module once her lessons are complete.](https://github.com/Ayana-Gray/CS690-Project/issues/20)
+   * FR2:   [User can reset her Long Distance Training Module once her race is completed.](https://github.com/Ayana-Gray/CS690-Project/issues/21)
+   * FR3:   [User can reset the Novel Writing Project once the project is completed.](https://github.com/Ayana-Gray/CS690-Project/issues/22)
 
 
 * UC5: Add a Journal Entry 
-   * FR1:   [The user shall record a Journal entry]()
-   * FR2:   [The user shall be able to view old Journal entries.]()
+   * FR1:   [The user shall record a Journal entry](https://github.com/Ayana-Gray/CS690-Project/issues/23)
+   * FR2:   [The user shall be able to view old Journal entries.](https://github.com/Ayana-Gray/CS690-Project/issues/24)
   
 
   
@@ -89,11 +87,11 @@ This progress tracking software will help Sofia to break big goals into smaller 
 ##  Prioritization
 
 
-The prioritization for each of these Use Cases and Functional relationships are as follows:
+The prioritization for each of these functional and non-functional requirements are as follows:
 
-**High-priority use cases and their functional relationships**
+**High-priority Functional and Non-Functional Requirements**
 
-The Functional and Non-functional relationships are essential for the running of this application. The goal homepages must function properly for the user to get any benefit from the app. 
+These functional and non-functional requirements are essential for the running of this application. The goal homepages must function properly for the user to get any benefit from the app. 
 
   * UC1 FR1:  [Language learning shall consist of four types of lessons](https://github.com/Ayana-Gray/CS690-Project/issues/1)
    * UC1 FR2:  [The system shall create a weekly learning schedule with the four types of lessons.](https://github.com/Ayana-Gray/CS690-Project/issues/2)
@@ -107,23 +105,24 @@ The Functional and Non-functional relationships are essential for the running of
    * UC2 FR2:  [The system shall allow the user to view their weekly running schedule.](https://github.com/Ayana-Gray/CS690-Project/issues/10)
    * UC2 FR3:  [Each day the system will provide the user with their daily task(s).](https://github.com/Ayana-Gray/CS690-Project/issues/11)
    * UC2 FR4:  [User shall record their progress.](https://github.com/Ayana-Gray/CS690-Project/issues/12)
-
-   
+   * UC2 FR5:  [The system shall tabulate weekly milestones.](https://github.com/Ayana-Gray/CS690-Project/issues/13)
+   * UC2 FR6:  [The user shall have the ability to view a progress report of their weekly milestones.](https://github.com/Ayana-Gray/CS690-Project/issues/14)
+   * UC2 NFR1: [Usability - How easily users accomplish tasks.](https://github.com/Ayana-Gray/CS690-Project/issues/15)
+   * UC3 FR1:  [There shall be 5 phases. Each phase shall have one or more tasks to complete.](https://github.com/Ayana-Gray/CS690-Project/issues/16)
+   * UC3 FR2:  [The user shall record their progress.](https://github.com/Ayana-Gray/CS690-Project/issues/17)
+   * UC3 FR3:  [The user shall view which phases she has completed.](https://github.com/Ayana-Gray/CS690-Project/issues/18)
+   * UC3 NFR1: [Usability - How easily users accomplish tasks.](https://github.com/Ayana-Gray/CS690-Project/issues/19)
       
-       
-
-**Medium-priority use cases and functional relationships**
-
-After the main goal pages are established, the next step would be implementing the Add a New Goal. 
-
    
-**Low-priority use cases with their functional relationships.**
+**Low-priority functional requirements.**
 
-I set low priority for journal entries and reset goals because they're considered bonus features. Sofia didn’t say she needed them, but I thought they could be an added benefit in the future for her. The Journal would allow her reflect on her progress and gain insight into her struggles. The reset goal feature would keep her similar future goals organized and on track.
+I set low priority for journal entries and resetting goals because they're considered bonus features. Sofia didn’t say she needed them, but I thought they could be an added benefit in the future for her. The Journal would allow her reflect on her progress and gain insight into her struggles. The reset goal feature would keep her similar future goals organized and on track.
 
-   * UC3 FR6: [User shall have the ability to reset the project back to zero once the novel writing project is completed.](https://github.com/Ayana-Gray/CS690-Project/wiki/Home/_edit)
-   * UC5 FR1:   [The user shall record a Journal entry]()
-   * UC5 FR2:   [The user shall be able to view old Journal entries.]()
+   * UC4 FR1: [User can reset the Language Learning Module once her lessons are complete.](https://github.com/Ayana-Gray/CS690-Project/issues/20)
+   * UC4 FR2: [User can reset her Long Distance Training Module once her race is completed.](https://github.com/Ayana-Gray/CS690-Project/issues/21)
+   * UC4 FR3: [User can reset the Novel Writing Project once the project is completed.](https://github.com/Ayana-Gray/CS690-Project/issues/22)
+   * UC5 FR1:   [The user shall record a Journal entry](https://github.com/Ayana-Gray/CS690-Project/issues/23)
+   * UC5 FR2:   [The user shall be able to view old Journal entries.](https://github.com/Ayana-Gray/CS690-Project/issues/24)
   
 
 
