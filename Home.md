@@ -128,7 +128,7 @@ I set low priority for journal entries and resetting goals because they're consi
 
 ## Prototype
 
-  * Goal Homepages, Goal Creation and adjustment pages:   [Prototype Drawing](https://excalidraw.com/#json=kRLkPPAlc8V4vzBpBo9oO,kqUxSlAFENNPZHwtf1UKGQ)
+  * Goal Homepages, Menu options, Goal Reset, Journal:   [Prototype Drawing](https://excalidraw.com/#json=kRLkPPAlc8V4vzBpBo9oO,kqUxSlAFENNPZHwtf1UKGQ)
      
        
 
