@@ -33,8 +33,7 @@ At the end of the day, Sofia feels overwhelmed by her big dreams but determined 
 
 
 ## Business Requirement
-
-This progress tracking software will help Sofia to break big goals into smaller tasks, track her daily progress across multiple goals (Language learning, half marathon training, and book writing) to see how close she is to completing each goal so she can stay motivated instead of overwhelmed.
+This software will empower Sofia to tackle daunting goals of language learning, half-marathon training, and novel writing by breaking them into manageable daily actions. It ensures she stays motivated by tracking her daily progress across all goals and turning her overwhelming ambition into consistent achievement.
 
 ## Use Cases
 
@@ -128,7 +127,7 @@ I set low priority for journal entries and resetting goals because they're consi
 
 ## Prototype
 
-  * Goal Homepages, Menu options, Goal Reset, Journal:   [Prototype Drawing](https://excalidraw.com/#json=_RvGJdG6b94zcK77CWbsd,VCp0o8uDh9UXntO47nsRbA)
+  * Goal Homepages, Menu options, Goal Reset, Journal:   [Prototype Drawing](https://excalidraw.com/#json=tmVHrtsrKOCEOrLmNUZHK,XwJjTeLdaOsVDX_5C8Qmlw)
      
        
 
