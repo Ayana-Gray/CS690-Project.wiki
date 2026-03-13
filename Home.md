@@ -62,6 +62,7 @@ This software will empower Sofia to tackle daunting goals of language learning, 
    * FR1:  [There shall be 5 phases. Each phase shall have one or more tasks to complete.](https://github.com/Ayana-Gray/CS690-Project/issues/16)
    * FR2:  [The user shall record their progress.](https://github.com/Ayana-Gray/CS690-Project/issues/17)
    * FR3:  [The user shall view which phases she has completed.](https://github.com/Ayana-Gray/CS690-Project/issues/18)
+   * FR4:  [Each day the system will provide the user with their daily task(s).](https://github.com/Ayana-Gray/CS690-Project/issues/25)
    * NFR1: [Usability - How easily users accomplish tasks.](https://github.com/Ayana-Gray/CS690-Project/issues/19)
 
 
@@ -92,7 +93,7 @@ The prioritization for each of these functional and non-functional requirements 
 
 These functional and non-functional requirements are essential for the running of this application. The goal homepages must function properly for the user to get any benefit from the app. 
 
-  * UC1 FR1:  [Language learning shall consist of four types of lessons](https://github.com/Ayana-Gray/CS690-Project/issues/1)
+   * UC1 FR1:  [Language learning shall consist of four types of lessons](https://github.com/Ayana-Gray/CS690-Project/issues/1)
    * UC1 FR2:  [The system shall create a weekly learning schedule with the four types of lessons.](https://github.com/Ayana-Gray/CS690-Project/issues/2)
    * UC1 FR3:  [The system shall allow the user to view their weekly learning schedule.](https://github.com/Ayana-Gray/CS690-Project/issues/3)
    * UC1 FR4:  [Each day the system will provide the user with their daily task(s).](https://github.com/Ayana-Gray/CS690-Project/issues/4)
@@ -110,6 +111,7 @@ These functional and non-functional requirements are essential for the running o
    * UC3 FR1:  [There shall be 5 phases. Each phase shall have one or more tasks to complete.](https://github.com/Ayana-Gray/CS690-Project/issues/16)
    * UC3 FR2:  [The user shall record their progress.](https://github.com/Ayana-Gray/CS690-Project/issues/17)
    * UC3 FR3:  [The user shall view which phases she has completed.](https://github.com/Ayana-Gray/CS690-Project/issues/18)
+   * UC3 FR4:  [Each day the system will provide the user with their daily task(s).](https://github.com/Ayana-Gray/CS690-Project/issues/25)
    * UC3 NFR1: [Usability - How easily users accomplish tasks.](https://github.com/Ayana-Gray/CS690-Project/issues/19)
       
    
@@ -127,7 +129,7 @@ I set low priority for journal entries and resetting goals because they're consi
 
 ## Prototype
 
-  * Goal Homepages, Menu options, Goal Reset, Journal:   [Prototype Drawing](https://excalidraw.com/#json=tmVHrtsrKOCEOrLmNUZHK,XwJjTeLdaOsVDX_5C8Qmlw)
+  * Goal Homepages, Menu options, Goal Reset, Journal:   [Prototype Drawing](https://excalidraw.com/#json=SD9vlee6jMSt2tO2F04vN,VUF-WIYn6dwbRfyl1pqM8w)
      
        
 
