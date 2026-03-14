@@ -60,7 +60,7 @@ This software will empower Sofia to tackle daunting goals of language learning, 
 
 
 * UC3: Manage Novel Writing Project
-   * FR1:  [There shall be 5 phases. Each phase shall have one or more tasks to complete.](https://github.com/Ayana-Gray/CS690-Project/issues/16)
+   * FR1:  [There shall be 5 phases. Each phase shall have one or more tasks to complete. Completed Phase = Milestone.](https://github.com/Ayana-Gray/CS690-Project/issues/16)
    * FR2:  [The user shall record their progress.](https://github.com/Ayana-Gray/CS690-Project/issues/17)
    * FR3:  [The user shall view which phases she has completed.](https://github.com/Ayana-Gray/CS690-Project/issues/18)
    * FR4:  [Each day the system will provide the user with their daily task(s).](https://github.com/Ayana-Gray/CS690-Project/issues/25)
@@ -111,7 +111,7 @@ These functional and non-functional requirements are essential for the running o
    * UC2 FR6:  [The user shall have the ability to view a progress report of their weekly milestones.](https://github.com/Ayana-Gray/CS690-Project/issues/14)
    * UC2 FR7: [The system shall allow the user to set a reminder in the Long Distance Training daily task(s).](https://github.com/Ayana-Gray/CS690-Project/issues/26)
    * UC2 NFR1: [Usability - How easily users accomplish tasks.](https://github.com/Ayana-Gray/CS690-Project/issues/15)
-   * UC3 FR1:  [There shall be 5 phases. Each phase shall have one or more tasks to complete.](https://github.com/Ayana-Gray/CS690-Project/issues/16)
+   * UC3 FR1:  [There shall be 5 phases. Each phase shall have one or more tasks to complete. Completed Phase = Milestone.](https://github.com/Ayana-Gray/CS690-Project/issues/16)
    * UC3 FR2:  [The user shall record their progress.](https://github.com/Ayana-Gray/CS690-Project/issues/17)
    * UC3 FR3:  [The user shall view which phases she has completed.](https://github.com/Ayana-Gray/CS690-Project/issues/18)
    * UC3 FR4:  [Each day the system will provide the user with their daily task(s).](https://github.com/Ayana-Gray/CS690-Project/issues/25)
