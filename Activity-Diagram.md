@@ -17,7 +17,8 @@
 
 # UC4: Reset Language Learning, Long Distance Training, and Novel Writing Project.
 
-<img width="783" height="699" alt="Screenshot 2026-03-17 at 9 35 55 PM" src="https://github.com/user-attachments/assets/7815a07d-de7b-4d97-b5b4-8d54eda1f54d" />
+<img width="783" height="699" alt="Screenshot 2026-03-17 at 9 35 55 PM" src="https://github.com/user-attachments/assets/876c9b71-bad8-46f2-8989-5a1a8e6762da" />
+
 
 
 # UC5: Add a Journal Entry
