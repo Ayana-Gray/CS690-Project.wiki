@@ -1,16 +1,17 @@
 # UC1: Manage Language Learning
 
+<img width="1052" height="624" alt="Screenshot 2026-03-17 at 10 12 10 PM" src="https://github.com/user-attachments/assets/e875f18d-a09a-48bb-87ee-756035c0c5d4" />
 
-<img width="1011" height="731" alt="Screenshot 2026-03-17 at 9 35 20 PM" src="https://github.com/user-attachments/assets/eadacbfb-cbb7-4877-8eaa-2a01b82ce1f1" />
 
 # UC2: Manage Long Distance Training
 
-<img width="1004" height="616" alt="Screenshot 2026-03-17 at 9 35 37 PM" src="https://github.com/user-attachments/assets/71076af4-5ff2-40e7-8054-bf276105252b" />
+<img width="936" height="545" alt="Screenshot 2026-03-17 at 10 12 26 PM" src="https://github.com/user-attachments/assets/50203bee-fb52-4aec-b29e-ff9acc5c192a" />
 
 
 # UC3: Manage Novel Writing Project
 
-<img width="757" height="592" alt="Screenshot 2026-03-17 at 9 35 47 PM" src="https://github.com/user-attachments/assets/cb358b53-a060-47b8-ba40-6046da65cc7c" />
+<img width="788" height="487" alt="Screenshot 2026-03-17 at 10 12 41 PM" src="https://github.com/user-attachments/assets/4a101573-0117-41b4-b3ea-1466da4e5cce" />
+
 
 
 
