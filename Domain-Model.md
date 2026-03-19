@@ -15,6 +15,8 @@ This domain model represents a goal-tracking system designed to break down high-
 
 **JournalEntry:** A note, reflection, or update linked to a specific goal, milestone, or task.
 
+<img width="743" height="558" alt="Screenshot 2026-03-19 at 2 11 23 AM" src="https://github.com/user-attachments/assets/a9d9c2d7-bdf8-43d5-91f2-ca24dc4d2450" />
+
 
 
 # Entity Relationships and Constraints
