@@ -45,7 +45,6 @@ This software will empower Sofia to tackle daunting goals of language learning, 
    * FR4:  [Each day the system will provide the user with their daily task(s).](https://github.com/Ayana-Gray/CS690-Project/issues/4)
    * FR5:  [User shall record their daily progress for the given task.](https://github.com/Ayana-Gray/CS690-Project/issues/5)
    * FR6:  [The user shall have the ability to view a progress report](https://github.com/Ayana-Gray/CS690-Project/issues/6)
-   * FR7: [The system shall allow the user to set a reminder in the language learning daily task(s).](https://github.com/Ayana-Gray/CS690-Project/issues/7)
    * NFR1: [Usability - How easily users accomplish tasks.](https://github.com/Ayana-Gray/CS690-Project/issues/8)
   
 * UC2: Manage Long Distance Training
@@ -55,7 +54,6 @@ This software will empower Sofia to tackle daunting goals of language learning, 
    * FR4:  [User shall record their progress.](https://github.com/Ayana-Gray/CS690-Project/issues/12)
    * FR5:  [The system shall tabulate weekly milestones.](https://github.com/Ayana-Gray/CS690-Project/issues/13)
    * FR6:  [The user shall have the ability to view a progress report of their weekly milestones.](https://github.com/Ayana-Gray/CS690-Project/issues/14)
-   * FR7:  [The system shall allow the user to set a reminder in the Long Distance Training daily task(s).](https://github.com/Ayana-Gray/CS690-Project/issues/26)
    * NFR1: [Usability - How easily users accomplish tasks.](https://github.com/Ayana-Gray/CS690-Project/issues/15)
 
 
@@ -64,14 +62,13 @@ This software will empower Sofia to tackle daunting goals of language learning, 
    * FR2:  [The user shall record their progress.](https://github.com/Ayana-Gray/CS690-Project/issues/17)
    * FR3:  [The user shall view which phases she has completed.](https://github.com/Ayana-Gray/CS690-Project/issues/18)
    * FR4:  [Each day the system will provide the user with their daily task(s).](https://github.com/Ayana-Gray/CS690-Project/issues/25)
-   * FR5:  [The system shall allow the user to set a reminder in the Novel Writing Project daily task(s).](https://github.com/Ayana-Gray/CS690-Project/issues/27)
    * NFR1: [Usability - How easily users accomplish tasks.](https://github.com/Ayana-Gray/CS690-Project/issues/19)
 
 
-* UC4: Reset Language Learning, Long Distance Training, and Novel Writing Project.
-   * FR1:   [User can reset the Language Learning Module once her lessons are complete.](https://github.com/Ayana-Gray/CS690-Project/issues/20)
-   * FR2:   [User can reset her Long Distance Training Module once her race is completed.](https://github.com/Ayana-Gray/CS690-Project/issues/21)
-   * FR3:   [User can reset the Novel Writing Project once the project is completed.](https://github.com/Ayana-Gray/CS690-Project/issues/22)
+* UC4: Set A Reminder Language Learning, Long Distance Training, and Novel Writing Project.
+   * FR1:   [User can set a Reminder for the Language Learning Module.](https://github.com/Ayana-Gray/CS690-Project/issues/20)
+   * FR2:   [User can set a Reminder for the Half Marathon Training Module.](https://github.com/Ayana-Gray/CS690-Project/issues/21)
+   * FR3:   [User can set a Reminder for the Novel Creation.](https://github.com/Ayana-Gray/CS690-Project/issues/22)
 
 
 * UC5: Add a Journal Entry 
@@ -101,7 +98,6 @@ These functional and non-functional requirements are essential for the running o
    * UC1 FR4:  [Each day the system will provide the user with their daily task(s).](https://github.com/Ayana-Gray/CS690-Project/issues/4)
    * UC1 FR5:  [User shall record their daily progress for the given task.](https://github.com/Ayana-Gray/CS690-Project/issues/5)
    * UC1 FR6:  [The user shall have the ability to view a progress report](https://github.com/Ayana-Gray/CS690-Project/issues/6)
-   * UC1 FR7: [The system shall allow the user to set a reminder in the language learning daily task(s).](https://github.com/Ayana-Gray/CS690-Project/issues/7)
    * UC1 NFR1: [Usability- How easily users accomplish tasks.](https://github.com/Ayana-Gray/CS690-Project/issues/8)
    * UC2 FR1:  [The system shall create a 16 week progressive running schedule.](https://github.com/Ayana-Gray/CS690-Project/issues/9)
    * UC2 FR2:  [The system shall allow the user to view their weekly running schedule.](https://github.com/Ayana-Gray/CS690-Project/issues/10)
@@ -109,13 +105,11 @@ These functional and non-functional requirements are essential for the running o
    * UC2 FR4:  [User shall record their progress.](https://github.com/Ayana-Gray/CS690-Project/issues/12)
    * UC2 FR5:  [The system shall tabulate weekly milestones.](https://github.com/Ayana-Gray/CS690-Project/issues/13)
    * UC2 FR6:  [The user shall have the ability to view a progress report of their weekly milestones.](https://github.com/Ayana-Gray/CS690-Project/issues/14)
-   * UC2 FR7: [The system shall allow the user to set a reminder in the Long Distance Training daily task(s).](https://github.com/Ayana-Gray/CS690-Project/issues/26)
    * UC2 NFR1: [Usability - How easily users accomplish tasks.](https://github.com/Ayana-Gray/CS690-Project/issues/15)
    * UC3 FR1:  [There shall be 5 phases. Each phase shall have one or more tasks to complete. Completed Phase = Milestone.](https://github.com/Ayana-Gray/CS690-Project/issues/16)
    * UC3 FR2:  [The user shall record their progress.](https://github.com/Ayana-Gray/CS690-Project/issues/17)
    * UC3 FR3:  [The user shall view which phases she has completed.](https://github.com/Ayana-Gray/CS690-Project/issues/18)
    * UC3 FR4:  [Each day the system will provide the user with their daily task(s).](https://github.com/Ayana-Gray/CS690-Project/issues/25)
-   * UC3 FR5:  [The system shall allow the user to set a reminder in the Novel Writing Project daily task(s).](https://github.com/Ayana-Gray/CS690-Project/issues/27)
    * UC3 NFR1: [Usability - How easily users accomplish tasks.](https://github.com/Ayana-Gray/CS690-Project/issues/19)
       
    
@@ -123,9 +117,9 @@ These functional and non-functional requirements are essential for the running o
 
 I set low priority for journal entries and resetting goals because they're considered bonus features. Sofia didn’t say she needed them, but I thought they could be an added benefit in the future for her. The Journal would allow her reflect on her progress and gain insight into her struggles. The reset goal feature would keep her similar future goals organized and on track.
 
-   * UC4 FR1: [User can reset the Language Learning Module once her lessons are complete.](https://github.com/Ayana-Gray/CS690-Project/issues/20)
-   * UC4 FR2: [User can reset her Long Distance Training Module once her race is completed.](https://github.com/Ayana-Gray/CS690-Project/issues/21)
-   * UC4 FR3: [User can reset the Novel Writing Project once the project is completed.](https://github.com/Ayana-Gray/CS690-Project/issues/22)
+   * UC4 FR1: [User can set a Reminder for the Language Learning Module.](https://github.com/Ayana-Gray/CS690-Project/issues/20)
+   * UC4 FR2: [User can set a Reminder for the Half Marathon Training Module.](https://github.com/Ayana-Gray/CS690-Project/issues/21)
+   * UC4 FR3: [User can set a Reminder for the Novel Creation.](https://github.com/Ayana-Gray/CS690-Project/issues/22)
    * UC5 FR1:   [The user shall record a Journal entry](https://github.com/Ayana-Gray/CS690-Project/issues/23)
    * UC5 FR2:   [The user shall be able to view old Journal entries.](https://github.com/Ayana-Gray/CS690-Project/issues/24)
   
