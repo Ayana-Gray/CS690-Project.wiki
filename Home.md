@@ -115,7 +115,7 @@ These functional and non-functional requirements are essential for the running o
    
 **Low-priority functional requirements.**
 
-I set low priority for journal entries and resetting goals because they're considered bonus features. Sofia didn’t say she needed them, but I thought they could be an added benefit in the future for her. The Journal would allow her reflect on her progress and gain insight into her struggles. The reset goal feature would keep her similar future goals organized and on track.
+I set low priority for journal entries and setting reminders because they're considered bonus features. Sofia didn’t say she needed them, but I thought they could be an added benefit in the future for her. The Journal would allow her reflect on her progress and gain insight into her struggles. The setting reminders feature would keep her organized and on track seeing that she forgot her vocabulary list.
 
    * UC4 FR1: [User can set a Reminder for the Language Learning Module.](https://github.com/Ayana-Gray/CS690-Project/issues/20)
    * UC4 FR2: [User can set a Reminder for the Half Marathon Training Module.](https://github.com/Ayana-Gray/CS690-Project/issues/21)
