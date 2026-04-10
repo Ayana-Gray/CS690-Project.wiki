@@ -1,3 +1,12 @@
+
+
+<img width="1214" height="766" alt="Screenshot 2026-04-10 at 4 15 34 AM" src="https://github.com/user-attachments/assets/21a7b95a-6800-4302-9a66-21b002e649d7" />
+
+# Main Menu
+<img width="147" height="128" alt="Screenshot 2026-04-10 at 4 16 48 AM" src="https://github.com/user-attachments/assets/f69a32f7-205a-4878-bacd-a73517c6f8ec" />
+
+
+
 # Language Learning Prototype Design
 
 <img width="621" height="762" alt="Screenshot 2026-04-10 at 3 57 31 AM" src="https://github.com/user-attachments/assets/bef0f56a-329d-4a81-898a-df4dd8c44eab" />
