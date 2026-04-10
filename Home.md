@@ -125,9 +125,7 @@ I set low priority for journal entries and setting reminders because they're con
   
 
 
-## Prototype
 
-  * Goal Homepages, Menu options, Goal Reset, Journal:   [Prototype Drawing](https://excalidraw.com/#json=i3ZWkP2SEJ-3bEwQVsrmo,4elM_jshdrSGqPUePOFJXw)
      
        
 
