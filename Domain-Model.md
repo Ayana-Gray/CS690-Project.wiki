@@ -13,7 +13,9 @@ This domain model represents a goal-tracking system designed to break down high-
 
 **ProgressMetric:** Quantitative or qualitative data tracking completion (e.g., wordsWritten, vocabularyLearned, lessonsCompleted, phaseCompleted, milesRan, runsCompleted).
 
-**JournalEntry:** A note, reflection, or update linked to a specific goal, milestone, or task.
+**Reminder:** A note to remind the user to do something in regards to a specific goal
+
+**Journal:** A note, reflection, or update linked to a specific goal.
 
 <img width="983" height="546" alt="Screenshot 2026-04-10 at 5 45 16 AM" src="https://github.com/user-attachments/assets/f8c67c1c-0454-4510-80c7-c8879c18361e" />
 
