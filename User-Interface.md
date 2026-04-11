@@ -1,5 +1,23 @@
+# overview of User Interface features
+
+All Menus are designed to take the user back to the previous menu or to exit the program. 
+
+Once  a user selects an option in a menu, they are taken to that location. If that location does not prompt for user input, the user can press any key to return to the previous menu.
+
+ If a user is prompted to record progress and does not want to, just press enter to return to the previous menu. No progress will be recorded.
+
+Multiple reminders can be entered for each specific goal homepage. Creating a reminder is fairly simple. On the main menu, select Set a Reminder. Then select the module where you want the reminder to appear. Now enter your desired text and  press enter. You can now type another reminder on the next line. Once you are done, press Enter twice to return to the previous screen. Please note that once you type in a new reminder, the old one will be erased. If you intend on keeping that reminder, you must retype it.
+
+Before you enter your progress on the Record progress pages, you will be  shown your  current progress for informational purposes only.  When you are done entering your progress, you will be prompted to press any key to continue, and you will be returned to the previous menu.
+
+All user prompts are protected from incorrect information being entered, such as text in numerical prompts or the wrong number being selected amongst specific options.
+
+
+
+
 # Main Menu
 <img width="304" height="200" alt="Screenshot 2026-04-07 at 10 01 06 AM" src="https://github.com/user-attachments/assets/25ddf9d4-9dea-4e87-9bcc-43d9a6c160df" />
+
 
 
 # Language Learning  Console Design
@@ -44,6 +62,7 @@
 
 ### Half Marathon Record Progress (Under Construction)
 <img width="453" height="161" alt="Screenshot 2026-04-09 at 8 04 18 PM" src="https://github.com/user-attachments/assets/e5eca8a7-5ff2-49c1-bf70-1b258e964654" />
+
 
 ### Half Marathon View Progress Report (Under Construction)
 <img width="459" height="179" alt="Screenshot 2026-04-09 at 8 04 45 PM" src="https://github.com/user-attachments/assets/d01d8e05-64a6-4de9-9da1-4c9e6591f4a4" />
@@ -90,6 +109,7 @@
 ### Set A Reminder Menu
 
 <img width="427" height="211" alt="Screenshot 2026-04-09 at 7 37 12 PM" src="https://github.com/user-attachments/assets/e6894a97-ac89-4120-97b2-d99fb2f7c4f3" />
+
 
 ### Language Learning Reminder
 
