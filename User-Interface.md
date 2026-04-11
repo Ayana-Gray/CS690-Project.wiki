@@ -1,4 +1,4 @@
-# overview of User Interface features
+# Overview of User Interface Features
 
 All Menus are designed to take the user back to the previous menu or to exit the program. 
 
