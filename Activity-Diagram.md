@@ -17,7 +17,7 @@
 
 
 
-# UC4: Reset Language Learning, Long Distance Training, and Novel Writing Project.
+# UC4: Set a Reminder: Language Learning, Long Distance Training, and Novel Writing Project.
 
 <img width="988" height="736" alt="Screenshot 2026-04-09 at 9 48 19 PM" src="https://github.com/user-attachments/assets/b668ecd5-fb78-420c-903e-fbee5356c96b" />
 
