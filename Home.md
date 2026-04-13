@@ -61,7 +61,7 @@ This software will empower Sofia to tackle daunting goals of language learning, 
    * FR1:  [There shall be 5 phases. Each phase shall have one or more tasks to complete. Completed Phase = Milestone.](https://github.com/Ayana-Gray/CS690-Project/issues/16)
    * FR2:  [The user shall record their progress.](https://github.com/Ayana-Gray/CS690-Project/issues/17)
    * FR3:  [The user shall view which phases she has completed.](https://github.com/Ayana-Gray/CS690-Project/issues/18)
-   * FR4:  [Each day the system will provide the user with their daily task(s).](https://github.com/Ayana-Gray/CS690-Project/issues/25)
+   * FR4:  [Each day the system will provide the user with their daily task(s).](https://github.com/Ayana-Gray/CS690-Project/issues/28)
    * NFR1: [Usability - How easily users accomplish tasks.](https://github.com/Ayana-Gray/CS690-Project/issues/19)
 
 
