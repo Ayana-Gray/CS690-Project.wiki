@@ -4,7 +4,7 @@
 
 
 ### Clone the repository in your local
-* Run the following comand to clone it in your local
+* Run the following command to clone it in your local
 * git clone https://github.com/Ayana-Gray/CS690-Project
 
 ### Testing
