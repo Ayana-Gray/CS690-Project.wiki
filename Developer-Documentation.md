@@ -8,15 +8,14 @@
 * git clone https://github.com/Ayana-Gray/CS690-Project
 
 ### Testing
-* cd ProgressProject 
+* cd FinalProject 
 * cd GoalProgressTracker
 * Run the test command: dotnet test 
 * If the tests pass, you are safely in the development environment.
 
 ### Running
-* Go inside the project directory
-* cd ProgressProject to get into solution
-* cd GoalProgressTracker to get into the project
+* cd FinalProject
+* cd GoalProgressTracker
 * dotnet run
 
 
