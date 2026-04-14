@@ -25,6 +25,10 @@ All user prompts are protected from incorrect information being entered, such as
 ### Language Learning Menu
 <img width="319" height="208" alt="Screenshot 2026-04-07 at 10 01 17 AM" src="https://github.com/user-attachments/assets/b052c051-7a2f-45c5-9da6-ff9be1f86402" />
 
+### Language Learning Homepage
+<img width="535" height="377" alt="Screenshot 2026-04-14 at 9 06 36 AM" src="https://github.com/user-attachments/assets/9bc62b34-4c93-4319-8381-966c0dab48cd" />
+
+
 ### Language Learning Schedule
 <img width="478" height="263" alt="Screenshot 2026-04-07 at 10 01 52 AM" src="https://github.com/user-attachments/assets/a4abe686-5770-4ff0-b90a-c8f760e1d51b" />
 
@@ -47,8 +51,7 @@ All user prompts are protected from incorrect information being entered, such as
 <img width="451" height="155" alt="Screenshot 2026-04-07 at 10 05 15 AM" src="https://github.com/user-attachments/assets/15ec84df-156d-4e23-b418-ae564b348e75" />
 
 ### Language Learning Progress Report
-<img width="472" height="225" alt="Screenshot 2026-04-07 at 10 05 37 AM" src="https://github.com/user-attachments/assets/f2dff38e-ffe0-4d13-b7e8-127cf5f08c93" />
-
+<img width="477" height="334" alt="Screenshot 2026-04-14 at 9 07 06 AM" src="https://github.com/user-attachments/assets/2e0226d6-ec66-46f3-b357-264bc3f9ef25" />
 
 
 # Half Marathon Training Console Design
@@ -56,16 +59,19 @@ All user prompts are protected from incorrect information being entered, such as
 ### Half Marathon Training Menu
 <img width="319" height="213" alt="Screenshot 2026-04-09 at 7 26 00 PM" src="https://github.com/user-attachments/assets/200a2d49-9fc0-4313-adf4-348eccd2d696" />
 
+### Half Marathon Homepage
+<img width="737" height="501" alt="Screenshot 2026-04-14 at 9 07 24 AM" src="https://github.com/user-attachments/assets/84242681-d647-4103-8ab5-88ab61f9ff4e" />
+
 
 ### Half Marathon View 16 week Schedule
 <img width="757" height="354" alt="Screenshot 2026-04-07 at 10 06 12 AM" src="https://github.com/user-attachments/assets/8978cccf-876c-4e17-ad91-4443d242edfb" />
 
-### Half Marathon Record Progress (Under Construction)
-<img width="453" height="161" alt="Screenshot 2026-04-09 at 8 04 18 PM" src="https://github.com/user-attachments/assets/e5eca8a7-5ff2-49c1-bf70-1b258e964654" />
+### Half Marathon Record Progress 
+<img width="456" height="310" alt="Screenshot 2026-04-14 at 9 08 28 AM" src="https://github.com/user-attachments/assets/6a35b4e9-6a91-4cf6-a905-8e8a1b36620c" />
 
 
-### Half Marathon View Progress Report (Under Construction)
-<img width="459" height="179" alt="Screenshot 2026-04-09 at 8 04 45 PM" src="https://github.com/user-attachments/assets/d01d8e05-64a6-4de9-9da1-4c9e6591f4a4" />
+### Half Marathon View Progress Report
+<img width="479" height="299" alt="Screenshot 2026-04-14 at 9 07 38 AM" src="https://github.com/user-attachments/assets/6cd48610-4f44-4aae-b72b-684b7f42a52d" />
 
 
 ### Half Marathon Set Race Date
@@ -78,13 +84,14 @@ All user prompts are protected from incorrect information being entered, such as
 
 
 ### Novel Creation Homepage
-<img width="522" height="688" alt="Screenshot 2026-04-09 at 7 34 01 PM" src="https://github.com/user-attachments/assets/15e49459-1b79-4d5d-ab8e-f33fe4cc7f0e" />
+<img width="532" height="599" alt="Screenshot 2026-04-14 at 9 09 23 AM" src="https://github.com/user-attachments/assets/f5c926f5-92ad-4e86-8fa6-7e5fb74c858e" />
+
 
 ### Record Progress For Novel Creation
 <img width="471" height="167" alt="Screenshot 2026-04-09 at 7 34 28 PM" src="https://github.com/user-attachments/assets/a974d551-2005-4ea7-94bd-68169c7da284" />
 
 ### Novel Creation Progress Report
-<img width="473" height="204" alt="Screenshot 2026-04-09 at 7 34 55 PM" src="https://github.com/user-attachments/assets/7feaf2f5-31ae-48f7-99ea-51afd940209f" />
+<img width="484" height="196" alt="Screenshot 2026-04-14 at 9 09 54 AM" src="https://github.com/user-attachments/assets/69ec265c-cdb8-4454-8c8d-9a1a8edc775b" />
 
 
 
@@ -96,11 +103,12 @@ All user prompts are protected from incorrect information being entered, such as
 <img width="265" height="168" alt="Screenshot 2026-04-09 at 7 36 12 PM" src="https://github.com/user-attachments/assets/362929c2-2508-4692-b2be-bd9f1fdee583" />
 
 ### Create Journal Entry
-<img width="441" height="205" alt="Screenshot 2026-04-09 at 8 30 58 PM" src="https://github.com/user-attachments/assets/846b97b2-0d80-4bbd-b893-2f085d307f9c" />
+<img width="601" height="181" alt="Screenshot 2026-04-14 at 9 10 25 AM" src="https://github.com/user-attachments/assets/3de7241a-897a-41bb-b343-4c0e93f829d7" />
+
 
 
 ### View Journal Entry
-<img width="865" height="291" alt="Screenshot 2026-04-09 at 7 36 55 PM" src="https://github.com/user-attachments/assets/6724a436-14a0-492b-9aeb-6917f4b188d1" />
+<img width="598" height="235" alt="Screenshot 2026-04-14 at 9 10 39 AM" src="https://github.com/user-attachments/assets/f67a0d2c-3959-4937-bd83-610bbd23d049" />
 
 
 
@@ -112,13 +120,16 @@ All user prompts are protected from incorrect information being entered, such as
 
 
 ### Language Learning Reminder
+<img width="388" height="183" alt="Screenshot 2026-04-14 at 9 11 07 AM" src="https://github.com/user-attachments/assets/64f3b6bf-6e13-406b-86b7-f9c93cab04d8" />
 
-<img width="413" height="178" alt="Screenshot 2026-04-09 at 8 01 16 PM" src="https://github.com/user-attachments/assets/4700d5dd-43df-4188-8259-d38b4ebdb21e" />
+
 
 ### Half Marathon Training Reminder
 
-<img width="402" height="194" alt="Screenshot 2026-04-09 at 8 01 33 PM" src="https://github.com/user-attachments/assets/6b21249d-0704-4295-a382-93fa98102f0e" />
+<img width="412" height="207" alt="Screenshot 2026-04-14 at 9 11 20 AM" src="https://github.com/user-attachments/assets/b96a7cd3-7a81-480b-bfa0-33d153f9932a" />
+
 
 ### Novel Creation Reminder
-<img width="405" height="197" alt="Screenshot 2026-04-09 at 8 01 45 PM" src="https://github.com/user-attachments/assets/2850604e-0903-4386-b79e-44682d3a968f" />
+<img width="414" height="205" alt="Screenshot 2026-04-14 at 9 11 32 AM" src="https://github.com/user-attachments/assets/6835db4c-2933-47cf-8695-a043ce729835" />
+
 
