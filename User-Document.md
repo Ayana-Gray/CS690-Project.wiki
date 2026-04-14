@@ -186,6 +186,37 @@ How reminder input works:
 
 Please note that once you type in a new reminder, the old one will be erased. If you intend on keeping that reminder, you must retype it.
 
+### Journal Menu
+<img width="265" height="168" alt="Screenshot 2026-04-09 at 7 36 12 PM" src="https://github.com/user-attachments/assets/362929c2-2508-4692-b2be-bd9f1fdee583" />
+
+### Create Journal Entry
+<img width="601" height="181" alt="Screenshot 2026-04-14 at 9 10 25 AM" src="https://github.com/user-attachments/assets/3de7241a-897a-41bb-b343-4c0e93f829d7" />
+
+
+
+### View Journal Entry
+<img width="598" height="235" alt="Screenshot 2026-04-14 at 9 10 39 AM" src="https://github.com/user-attachments/assets/f67a0d2c-3959-4937-bd83-610bbd23d049" />
+
+
+
+### Set A Reminder Menu
+
+<img width="427" height="211" alt="Screenshot 2026-04-09 at 7 37 12 PM" src="https://github.com/user-attachments/assets/e6894a97-ac89-4120-97b2-d99fb2f7c4f3" />
+
+
+### Language Learning Reminder
+<img width="388" height="183" alt="Screenshot 2026-04-14 at 9 11 07 AM" src="https://github.com/user-attachments/assets/64f3b6bf-6e13-406b-86b7-f9c93cab04d8" />
+
+
+
+### Half Marathon Training Reminder
+
+<img width="412" height="207" alt="Screenshot 2026-04-14 at 9 11 20 AM" src="https://github.com/user-attachments/assets/b96a7cd3-7a81-480b-bfa0-33d153f9932a" />
+
+
+### Novel Creation Reminder
+<img width="414" height="205" alt="Screenshot 2026-04-14 at 9 11 32 AM" src="https://github.com/user-attachments/assets/6835db4c-2933-47cf-8695-a043ce729835" />
+
 ## Data Files
 
 Your progress and notes are stored in local files:
