@@ -115,7 +115,7 @@ These functional requirements are somewhat essential for the running of this app
 
    * UC1 FR4:  [Each day the system will provide the user with their daily task(s).](https://github.com/Ayana-Gray/CS690-Project/issues/4)
    * UC2 FR3:  [Each day the system will provide the user with their daily task(s).](https://github.com/Ayana-Gray/CS690-Project/issues/11)
-   * UC3 FR4:  [Each day the system will provide the user with their daily task(s).](https://github.com/Ayana-Gray/CS690-Project/issues/25)
+   * UC3 FR4:  [Each day the system will provide the user with their daily task(s).](https://github.com/Ayana-Gray/CS690-Project/issues/28)
 
 **Low-priority functional requirements.**
 
