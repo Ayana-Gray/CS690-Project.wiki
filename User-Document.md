@@ -167,7 +167,21 @@ How journal entry input works:
 3. Entry is saved to Journal.txt.
 
 The journal is a place to reflect challenges and achievements
-Entries are saved so you can view them later on. Again if you dont want to type anything just press enter a few times
+Entries are saved so you can view them later on. Again if you dont want to type anything just press enter a few times.
+
+
+### Journal Menu
+<img width="265" height="168" alt="Screenshot 2026-04-09 at 7 36 12 PM" src="https://github.com/user-attachments/assets/362929c2-2508-4692-b2be-bd9f1fdee583" />
+
+### Create Journal Entry
+<img width="601" height="181" alt="Screenshot 2026-04-14 at 9 10 25 AM" src="https://github.com/user-attachments/assets/3de7241a-897a-41bb-b343-4c0e93f829d7" />
+
+
+
+### View Journal Entry
+<img width="598" height="235" alt="Screenshot 2026-04-14 at 9 10 39 AM" src="https://github.com/user-attachments/assets/f67a0d2c-3959-4937-bd83-610bbd23d049" />
+
+
 
 ## Set A Reminder
 
@@ -185,19 +199,6 @@ How reminder input works:
 4. Reminder file is updated.
 
 Please note that once you type in a new reminder, the old one will be erased. If you intend on keeping that reminder, you must retype it.
-
-### Journal Menu
-<img width="265" height="168" alt="Screenshot 2026-04-09 at 7 36 12 PM" src="https://github.com/user-attachments/assets/362929c2-2508-4692-b2be-bd9f1fdee583" />
-
-### Create Journal Entry
-<img width="601" height="181" alt="Screenshot 2026-04-14 at 9 10 25 AM" src="https://github.com/user-attachments/assets/3de7241a-897a-41bb-b343-4c0e93f829d7" />
-
-
-
-### View Journal Entry
-<img width="598" height="235" alt="Screenshot 2026-04-14 at 9 10 39 AM" src="https://github.com/user-attachments/assets/f67a0d2c-3959-4937-bd83-610bbd23d049" />
-
-
 
 ### Set A Reminder Menu
 
