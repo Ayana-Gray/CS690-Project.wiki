@@ -103,6 +103,8 @@ From this menu you can:
 3. Record running progress
 4. View progress report
 
+Before you do anything in this module, you must **set the Race date**
+
 Again, If a user is prompted to record progress and does not want to, just press enter to return to the previous menu. No progress will be recorded.
 
 ### Half Marathon Training Menu
