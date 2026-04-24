@@ -17,7 +17,8 @@ This domain model represents a goal-tracking system designed to break down high-
 
 **Journal:** A note, reflection, or update linked to a specific goal.
 
-<img width="983" height="546" alt="Screenshot 2026-04-10 at 5 45 16 AM" src="https://github.com/user-attachments/assets/f8c67c1c-0454-4510-80c7-c8879c18361e" />
+
+<img width="1075" height="582" alt="Screenshot 2026-04-24 at 10 18 42 AM" src="https://github.com/user-attachments/assets/68411f97-ea41-474c-bce6-bb1639d86b30" />
 
 
 
