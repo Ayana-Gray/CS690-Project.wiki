@@ -18,5 +18,28 @@ To Run type:
 dotnet GoalProgressTracker.dll
 ```
 
+### How to find it on a Mac Compter 
+Download the executable called GoalProgressTracker.zip
+open terminal and type:
+
+```bash
+cd Downloads
+ls
+```
+
+Look for GoalProgressTracker. Once found type: 
+
+```bash
+cd GoalProgressTracker
+ls
+```
+look for GoalProgressTracker.dll once found type:
+
+```bash
+dotnet GoalProgressTracker.dll
+```
+
+
+
 
 
