@@ -20,10 +20,19 @@ dotnet --version
 ## Local Deployment (Run From Source)
 
 1. Clone or download the repository.
-   * Run the following comand to clone it in your local
+   * Run the following command to clone it in your local
 ```bash
 git clone https://github.com/Ayana-Gray/CS690-Project
 ```
+   * Or you can obtain the latest release at:
+
+```bash
+https//github.com/Ayana-Gray/CS690-Project/releases
+```
+   * Download the executable called GoalProgressTracker.zip
+
+   * Unzip it in your Local
+
 2. Open a terminal in the repository root.
 3. Move to the project folder:
 
