@@ -11,5 +11,12 @@ Download the executable called GoalProgressTracker.zip
 
 Unzip it in your Local
 
+Open the extracted folder in a new terminal window.
+
+To Run type: 
+``` bash
+dotnet GoalProgressTracker.dll
+```
+
 
 
