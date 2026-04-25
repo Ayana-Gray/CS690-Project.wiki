@@ -3,7 +3,7 @@
 Obtain the latest release at:
 
 ```bash
-https//github.com/Ayana-Gray/CS690-Project/releases/
+https//github.com/Ayana-Gray/CS690-Project/releases
 
 ```
 
