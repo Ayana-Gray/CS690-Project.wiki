@@ -33,6 +33,7 @@ This repository is protected so you cannot commit directly into the main branch.
 ### Making A Release
 * Inside the solution directory called: FinalProject
 * Type "dotnet publish"
-* Copy/paste 'Journal.txt', 'progressMetrics.json', 'LanguageLearningReminders.txt', 'HalfMarathonReminders.txt', 'NovelCreationReminders.txt' file to the publish folder noted in the output of the command
-* *zip -r GoalProgressTracker.zip * to create the zip file of the executables
+* Copy/paste 'Journal.txt', 'progressMetrics.json', 'LanguageLearningReminders.txt', 'HalfMarathonReminders.txt', 'NovelCreationReminders.txt' file to the publish folder noted in the output of the command 
+(Program Automatically makes these files as well)
+* zip -r GoalProgressTracker.zip * to create the zip file of the executables
 * Create a new release in GitHub with the appropriate version number and notes
