@@ -23,6 +23,9 @@ dotnet --version
    * Run the following command to clone it in your local
 ```bash
 git clone https://github.com/Ayana-Gray/CS690-Project
+cd FinalProject
+cd GoalProgressTracker
+dotnet run
 ```
    * Or you can obtain the latest release at:
 
@@ -32,6 +35,13 @@ https://github.com/Ayana-Gray/CS690-Project/releases/tag/v1.0.0
    * Download the executable called GoalProgressTracker.zip
 
    * Unzip it in your Local
+
+   * In your terminal 
+```bash
+cd Downloads
+cd GoalProgressTracker 
+dotnet GoalProgressTracker.dll
+```
 
 2. Open a terminal in the repository root.
 3. Move to the project folder:
