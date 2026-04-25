@@ -27,7 +27,7 @@ git clone https://github.com/Ayana-Gray/CS690-Project
    * Or you can obtain the latest release at:
 
 ```bash
-https//github.com/Ayana-Gray/CS690-Project/releases
+https://github.com/Ayana-Gray/CS690-Project/releases/tag/v1.0.0
 ```
    * Download the executable called GoalProgressTracker.zip
 
