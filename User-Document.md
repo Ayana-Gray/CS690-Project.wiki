@@ -58,16 +58,16 @@ From the Main Menu you are led to another Menu Called Language Learning:
 3. Record progress
 4. View progress report
 
-From the Language Learning Menu you can view the Language Learning homepage. Which will provide you with a weekly schedule,  the  daily task for the day, a short progress report, a reminder if there is one saved and a Message reminding you to enter in your  daily progress.
+From the Language Learning Menu you can view the Language Learning homepage. Which will provide you with a weekly schedule, a  daily task for the day, a short progress report, a saved reminder and a message reminding you to record your  daily progress.
 
-Option 2 allows you to view the weekly schedule in entirety so you can see upcoming activities for the week. The current day and date will be featured at the top of this page for easy reference.
+Option 2 - Allows you to view the entire weekly schedule for Language Learning, so you can view upcoming lessons for the week. The current day and date will be featured at the top of this page for reference.
 
-Option 3  Leads you to a record progress menu which allows you to record your progress based on the 4 individual Lessons and excecises. The actions to record are fairly simple. Choose the lesson/exercise you want to record progress under and enter the amount of words learned or exercises/lessons you want to record as completed. Press enter and the amount will be saved for future reference. Each page will feature how many words/lessons/ exercises are already completed thus far.
+Option 3 - Leads you to a record progress menu which allows you to record your progress based on the 4 individual Lessons and exercises. The actions to record your progress are fairly simple. select the lesson/exercise you want to record progress for and enter the amount of words learned or exercises/lessons completed. Press enter and the amount will be saved for future reference. Each page will feature how many words/lessons/ exercises are already completed thus far.
 
-Option 4. Allows you to view the progress report for all of your Words Learned and Lessons/exercises completed. It will also give you your overprogress for the entire Language Learning Goal as well as any milestones you may have completed. Milestones are activated when 25%, 50%, 75%, and 100% completion of the goal is met.
+Option 4. Allows you to view the progress report for all of your Words Learned and Lessons/exercises completed. It will also give you your over all progress as well as any milestones you may have completed. Milestones are activated when you complete 25%, 50%, 75%, and 100%  of the goal.
 
 
-Please not that progress values are stored and reused when you run the app again.
+Please note that progress values are stored and reused when you run the app again.
 
 ### Language Learning Menu
 <img width="319" height="208" alt="Screenshot 2026-04-07 at 10 01 17 AM" src="https://github.com/user-attachments/assets/b052c051-7a2f-45c5-9da6-ff9be1f86402" />
@@ -103,24 +103,24 @@ Please not that progress values are stored and reused when you run the app again
 
 ## Half Marathon Training
 
-From the Main Menu you are led to This Half Marathon Training menu  where you can:
+From the Main Menu you are led to this Half Marathon Training menu where you can:
 
 1. View Half Marathon training homepage
 2. View 16 week training schedule 
-3. Record running progress
-4. View progress report
-5. Set Race Date
+3. Record progress
+4. View a progress report
+5. Set A Race Date
 
 Before you do anything in this module, you must **set the Race date** which is option 5
-The race date ensures the program runs smoothly and all the fields populate correctly. So please do this first before you enter into any of the other menu options.
+The race date ensures the program runs smoothly and all the fields populate correctly. So please do this first before you enter into any of the other menu options for Half Marathon Training.
 
-Adding a Race date is fairly simple. select option 5 by typing 5. You will be taken to the set Race date page. If a racedate is already recorded the date will be listed at the top of the page. If not just enter a new one. If you want to add the date of August 8, 2026. Type 2026-08-08 and press enter. Now the date is saved. Please note the race day is on a Saturday. So choose any Saturday that is  no greater than 16 weeks away.
+Adding a Race date is fairly simple. Select option 5. You will be taken to the set Race date page. If a race date is already recorded, the date will be listed at the top of the page. If it is not, just enter a new one. If you want to add the date of August 8, 2026. Type 2026-08-08 and press enter. Now the date is saved. Please note the race day is typically on a Saturday. So choose any Saturday that is  no greater than 16 weeks away.
 
 This Half Marathon Training module tracks your 16 week half marathon training journey. Each day it will tell you what you should do to train for the upcoming half marathon. 
 
-Option 1 leads you to the Half marathon Training Homepage. over here you will be provided with a weekly schedule,  the  daily task for the day, a short progress report, a reminder if there is one saved and a message reminding you to enter in your  daily progress.
+Option 1 leads you to the Half marathon Training Homepage. Over here you will be provided with a weekly schedule,  the  daily task for the day, a short progress report, a reminder if there is one saved and a message reminding you to log your daily progress.
 
-Option 2 Record Progress will lead you to a page where you can enter in your progress. For some this may seem a little confusing seeing that your running schedule is not in front of you. So to ease this confusion, the current weeks runs  and  target miles will be featured at the top of the page. 
+Option 2 Record Progress will lead you to a page where you can enter in your progress. For some this may seem a little confusing seeing that your running schedule is not in front of you. So to ease this confusion, the current weeks runs  and  target miles will be featured at the top of the page for reference. 
 
 The first prompt will ask you to enter a week to record your progress under. Next it will ask you how many runs you are entering in for that week. You can only enter in up to 4 runs for that week. If you don't know if you entered in a run it will tell you how many runs you recorded thus far. Enter your amount and press enter. Next the system will provide you with that weeks schedule and it will ask you how many miles you ran. Add up the total miles for the runs you selected and press enter. If you aren't able to add efficiently, I would suggest that you only enter in 1 run at a time to make this process a little easier. Once you are done you will be taken back to the main menu.
 
