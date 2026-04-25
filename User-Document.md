@@ -51,16 +51,23 @@ Type the number for your selection and press Enter.
 
 ## Language Learning
 
-From that option you are led to another Menu Called Language Learning:
+From the Main Menu you are led to another Menu Called Language Learning:
 
 1. View the Language Learning homepage
 2. View schedule information
 3. Record progress
 4. View progress report
 
-Progress values are stored and reused when you run the app again.
+From the Language Learning Menu you can view the Language Learning homepage. Which will provide you with a weekly schedule,  the  daily task for the day, a short progress report, a reminder if there is one saved and a Message reminding you to enter in your  daily progress.
 
-Also all homepages will provide a weekly schedule or at least the task for the day, a short progress report, daily task, a reminder if there is one entered in and words reminding you to enter in your progress.
+Option 2 allows you to view the weekly schedule in entirety so you can see upcoming activities for the week. The current day and date will be featured at the top of this page for easy reference.
+
+Option 3  Leads you to a record progress menu which allows you to record your progress based on the 4 individual Lessons and excecises. The actions to record are fairly simple. Choose the lesson/exercise you want to record progress under and enter the amount of words learned or exercises/lessons you want to record as completed. Press enter and the amount will be saved for future reference. Each page will feature how many words/lessons/ exercises are already completed thus far.
+
+Option 4. Allows you to view the progress report for all of your Words Learned and Lessons/exercises completed. It will also give you your overprogress for the entire Language Learning Goal as well as any milestones you may have completed. Milestones are activated when 25%, 50%, 75%, and 100% completion of the goal is met.
+
+
+Please not that progress values are stored and reused when you run the app again.
 
 ### Language Learning Menu
 <img width="319" height="208" alt="Screenshot 2026-04-07 at 10 01 17 AM" src="https://github.com/user-attachments/assets/b052c051-7a2f-45c5-9da6-ff9be1f86402" />
@@ -96,16 +103,28 @@ Also all homepages will provide a weekly schedule or at least the task for the d
 
 ## Half Marathon Training
 
-From this menu you can:
+From the Main Menu you are led to This Half Marathon Training menu  where you can:
 
-1. View training homepage
-2. See schedule and current training week context
+1. View Half Marathon training homepage
+2. View 16 week training schedule 
 3. Record running progress
 4. View progress report
+5. Set Race Date
 
-Before you do anything in this module, you must **set the Race date**
+Before you do anything in this module, you must **set the Race date** which is option 5
+The race date ensures the program runs smoothly and all the fields populate correctly. So please do this first before you enter into any of the other menu options.
 
-Again, If a user is prompted to record progress and does not want to, just press enter to return to the previous menu. No progress will be recorded.
+Adding a Race date is fairly simple. select option 5 by typing 5. You will be taken to the set Race date page. If a racedate is already recorded the date will be listed at the top of the page. If not just enter a new one. If you want to add the date of August 8, 2026. Type 2026-08-08 and press enter. Now the date is saved. Please note the race day is on a Saturday. So choose any Saturday that is  no greater than 16 weeks away.
+
+This Half Marathon Training module tracks your 16 week half marathon training journey. Each day it will tell you what you should do to train for the upcoming half marathon. 
+
+Option 1 leads you to the Half marathon Training Homepage. over here you will be provided with a weekly schedule,  the  daily task for the day, a short progress report, a reminder if there is one saved and a message reminding you to enter in your  daily progress.
+
+Option 2 Record Progress will lead you to a page where you can enter in your progress. For some this may seem a little confusing seeing that your running schedule is not in front of you. So to ease this confusion, the current weeks runs  and  target miles will be featured at the top of the page. 
+
+The first prompt will ask you to enter a week to record your progress under. Next it will ask you how many runs you are entering in for that week. You can only enter in up to 4 runs for that week. If you don't know if you entered in a run it will tell you how many runs you recorded thus far. Enter your amount and press enter. Next the system will provide you with that weeks schedule and it will ask you how many miles you ran. Add up the total miles for the runs you selected and press enter. If you aren't able to add efficiently, I would suggest that you only enter in 1 run at a time to make this process a little easier. Once you are done you will be taken back to the main menu.
+
+Please note, that if a user is prompted to record progress and does not want to, just press enter to return to the previous menu. No progress will be recorded.
 
 ### Half Marathon Training Menu
 <img width="319" height="213" alt="Screenshot 2026-04-09 at 7 26 00 PM" src="https://github.com/user-attachments/assets/200a2d49-9fc0-4313-adf4-348eccd2d696" />
@@ -130,13 +149,18 @@ Again, If a user is prompted to record progress and does not want to, just press
 
 ## Novel Creation
 
-From this menu you can:
+From the Main Menu you are led to this Novel Creation Menu  where you can:
 
 1. View novel creation homepage
-2. Record writing/phase progress
-3. View progress report
+2. Record 1 draft word count or phase progress
+3. View Progess Report
 
-Novel Creation is the only menu without a Progress report. And the reason is that the progress report is listed on the Novel Creation Homepage.
+As stated before the Novel Creation Homepage is a place where you can view  the  daily task for the day, access your progress report,  see your reminder if there is one saved, view which novel phase are completed and which ones are pending and a Message reminding you to enter in your  daily progress.
+
+Option 2 allow you to record your progress. The first prompt will ask you for a first draft word count. If you dont have any words to count press 0. Next you will be asked which phase you are completing. just enter a number and press enter. Please not that if you try to enter a phase higher than 2 and your word count is less than 80000 you will not be permitted to do so. Part of phase 2 is writing a first draft that is at least 80k words so please complete that first. Please note, that if a user is prompted to record progress and does not want to, just press enter to return to the previous menu. No progress will be recorded.
+
+Lastly, option 3 allows you to see how many words you recorded and how many phases you completed.
+
 
 ### Novel Creation Menu
 <img width="311" height="221" alt="Screenshot 2026-04-09 at 7 26 36 PM" src="https://github.com/user-attachments/assets/23862d1f-eb44-44c8-a9d4-b0ba2feaa2aa" />
@@ -169,7 +193,7 @@ How journal entry input works:
 3. Entry is saved to Journal.txt.
 
 The journal is a place to reflect challenges and achievements
-Entries are saved so you can view them later on. Again if you dont want to type anything just press enter a few times.
+Entries are saved so you can view them later on. Again if you dont want to type anything just press enter a few times. to return to the previous menu and nothing will be recorded.
 
 
 ### Journal Menu
