@@ -43,44 +43,6 @@ cd GoalProgressTracker
 dotnet GoalProgressTracker.dll
 ```
 
-2. Open a terminal in the repository root.
-3. Move to the project folder:
-
-```bash
-cd FinalProject/GoalProgressTracker
-```
-
-4. Restore dependencies:
-
-```bash
-dotnet restore
-```
-
-5. Build the app:
-
-```bash
-dotnet build -c Release
-```
-
-6. Run the app:
-
-```bash
-dotnet run -c Release
-```
-## Publish a Deployable Build
-
-From FinalProject/GoalProgressTracker:
-
-```bash
-dotnet publish -c Release -o ./publish
-```
-
-Published output will be in:
-
-- FinalProject/GoalProgressTracker/publish
-
-You can distribute this folder to another machine with the appropriate runtime.
-
 ## Data and Runtime Files
 
 The application reads/writes files in the project directory, including:
