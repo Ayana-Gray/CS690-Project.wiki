@@ -17,16 +17,21 @@ Verify SDK:
 dotnet --version
 ```
 
-## Local Deployment (Run From Source)
+## Local Deployment
 
 1. Clone or download the repository.
    * Run the following command to clone it in your local
 ```bash
 git clone https://github.com/Ayana-Gray/CS690-Project
+```
+   *Now type this to get it to run:
+
+```bash
 cd FinalProject
 cd GoalProgressTracker
 dotnet run
 ```
+
    * Or you can obtain the latest release at:
 
 ```bash
@@ -36,7 +41,7 @@ https://github.com/Ayana-Gray/CS690-Project/releases/tag/v1.0.0
 
    * Unzip it in your Local
 
-   * In your terminal 
+   * In your terminal type:
 ```bash
 cd Downloads
 cd GoalProgressTracker 
