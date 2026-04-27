@@ -59,6 +59,7 @@ The application reads/writes files in the project directory, including:
 - NovelCreationReminders.txt
 
 When deploying, keep these files with the executable if you want existing data to carry over.
+Otherwise, they will automatically be created when running the application.
 
 ## Environment Configuration
 
