@@ -1,11 +1,10 @@
 ## Project Overview
-Goal Progress Tracker is a C# console application targeting .NET 10.
+Goal Progress Tracker is a C# console application utilizing .NET 10.
 
 - Project file: FinalProject/GoalProgressTracker/ProgressTracker.csproj
-- Entry point: FinalProject/GoalProgressTracker/Program.cs
 - Solution file: FinalProject/FinalProject.slnx
 
-## Prerequisites
+## Requirements
 
 1. OS: Windows, macOS, or Linux
 2. .NET SDK: 10.0 (Install NET SDK Version 10 from the official page [NET SDK](https://dotnet.microsoft.com/en-us/download))
@@ -48,9 +47,9 @@ cd GoalProgressTracker
 dotnet GoalProgressTracker.dll
 ```
 
-## Data and Runtime Files
+## Data Files
 
-The application reads/writes files in the project directory, including:
+The application utilizes the following files:
 
 - progressMetrics.json
 - Journal.txt
@@ -61,9 +60,6 @@ The application reads/writes files in the project directory, including:
 When deploying, keep these files with the executable if you want existing data to carry over.
 Otherwise, they will automatically be created when running the application.
 
-## Environment Configuration
-
-No environment variables are required for default operation.
 
 ## Basic Verification Checklist
 
